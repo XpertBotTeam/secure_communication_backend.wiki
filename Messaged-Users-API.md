@@ -13,9 +13,9 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `UserID` | string | The id of the friend |
-> | `name` | string | The name of the friend  |
-> | `email` | string | The email of the friend  |
+> | `UserID` | string | The id of the friend we messaged |
+> | `name` | string | The name of the friend we messaged |
+> | `email` | string | The email of the friend we messaged |
 
 ## Example
 ```
