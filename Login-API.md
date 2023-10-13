@@ -13,8 +13,8 @@
 > ### 200 OK
 > | **Name** | **Type** | **Description** |
 > |:---|:---|:---|
-> | `email` | string | The email of the user that wants to register  |
-> | `password` | string | The password of the user that wants to register  |
+> | `email` | string | The email of the user that wants to login  |
+> | `password` | string | The password of the user that wants to login  |
 
 ## Example
 ```
