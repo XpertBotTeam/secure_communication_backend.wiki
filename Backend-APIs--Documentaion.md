@@ -11,3 +11,5 @@ Welcome to the secure communication backend wiki!
 * POST [/api/rejectFriendRequest](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Reject-Friend-Request-API)
 * POST [/api/sendMessage/{$recipientId}](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Send-Message-API-(Mobile))
 * POST [/api/destroyMessage/{$messageId}](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Destroy-Message-API)
+* POST [/api/publishToChannel](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Publish-To-Channel-API-(Sending-message-but-for-Web-using-sockets))
+* GET [/api/showMessage/{$recipientId}](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Show-Message-API)
