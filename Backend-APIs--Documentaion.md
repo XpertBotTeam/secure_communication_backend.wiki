@@ -7,3 +7,5 @@ Welcome to the secure communication backend wiki!
 * GET [/api/messagedUsers](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Messaged-Users-API)
 * GET [/api/getFriends](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Get-Friends-API)
 * GET [/api/getFriendRequests](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Get-Friend-Requests-API)
+* POST [/api/rejectFriendRequest](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Reject-Friend-Request-API)
+* POST [/api/rememberMe](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Remember-Me-API)
