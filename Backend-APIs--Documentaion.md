@@ -13,3 +13,4 @@ Welcome to the secure communication backend wiki!
 * POST [/api/destroyMessage/{$messageId}](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Destroy-Message-API)
 * POST [/api/publishToChannel](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Publish-To-Channel-API-(Sending-message-but-for-Web-using-sockets))
 * GET [/api/showMessage/{$recipientId}](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Show-Message-API)
+* POST [/api/setToken](https://github.com/XpertBotTeam/secure_communication_backend/wiki/Set-Token-API-(Mobile-Feature))
