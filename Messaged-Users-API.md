@@ -19,7 +19,7 @@
 
 ## Example
 ```
-POST https://scmp.xpertbotacademy.online/api/messagedUsers
+GET https://scmp.xpertbotacademy.online/api/messagedUsers
 ```
 ```json
 [
